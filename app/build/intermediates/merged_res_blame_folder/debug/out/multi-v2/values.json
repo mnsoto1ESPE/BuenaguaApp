@@ -1,0 +1,36 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.innovatech.buenagua.app-mergeDebugResources-3:/values/values.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\hp\\.gemini\\antigravity\\scratch\\BuenaguaApp\\app\\src\\main\\res\\values\\styles.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "6",
+                        "endColumns": "12",
+                        "endOffsets": "337"
+                    }
+                }
+            ]
+        },
+        {
+            "outputFile": "C:\\Users\\hp\\.gradle\\daemon\\7.5.1\\com.innovatech.buenagua.app-mergeDebugResources-3:\\values\\values.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\hp\\.gemini\\antigravity\\scratch\\BuenaguaApp\\app\\src\\main\\res\\values\\styles.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "6",
+                        "endColumns": "12",
+                        "endOffsets": "337"
+                    }
+                }
+            ]
+        }
+    ]
+}

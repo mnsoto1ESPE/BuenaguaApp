@@ -1,0 +1,8 @@
+com.innovatech.buenagua.app-pngs-0 C:\Users\hp\.gemini\antigravity\scratch\BuenaguaApp\app\build\generated\res\pngs\debug
+com.innovatech.buenagua.app-resValues-1 C:\Users\hp\.gemini\antigravity\scratch\BuenaguaApp\app\build\generated\res\resValues\debug
+com.innovatech.buenagua.app-rs-2 C:\Users\hp\.gemini\antigravity\scratch\BuenaguaApp\app\build\generated\res\rs\debug
+com.innovatech.buenagua.app-packageDebugResources-3 C:\Users\hp\.gemini\antigravity\scratch\BuenaguaApp\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.innovatech.buenagua.app-packageDebugResources-4 C:\Users\hp\.gemini\antigravity\scratch\BuenaguaApp\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.innovatech.buenagua.app-merged_res-5 C:\Users\hp\.gemini\antigravity\scratch\BuenaguaApp\app\build\intermediates\merged_res\debug
+com.innovatech.buenagua.app-debug-6 C:\Users\hp\.gemini\antigravity\scratch\BuenaguaApp\app\src\debug\res
+com.innovatech.buenagua.app-main-7 C:\Users\hp\.gemini\antigravity\scratch\BuenaguaApp\app\src\main\res

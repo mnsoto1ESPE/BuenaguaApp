@@ -1,0 +1,42 @@
+[
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\7.5.1\\com.innovatech.buenagua.app-merged_res-5:\\mipmap-mdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\7.5.1\\com.innovatech.buenagua.app-main-7:\\mipmap-mdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\7.5.1\\com.innovatech.buenagua.app-merged_res-5:\\mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\7.5.1\\com.innovatech.buenagua.app-main-7:\\mipmap-xxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\7.5.1\\com.innovatech.buenagua.app-merged_res-5:\\mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\7.5.1\\com.innovatech.buenagua.app-main-7:\\mipmap-xhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "com.innovatech.buenagua.app-merged_res-5:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.innovatech.buenagua.app-main-7:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.innovatech.buenagua.app-merged_res-5:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.innovatech.buenagua.app-main-7:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.innovatech.buenagua.app-merged_res-5:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.innovatech.buenagua.app-main-7:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.innovatech.buenagua.app-merged_res-5:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.innovatech.buenagua.app-main-7:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\7.5.1\\com.innovatech.buenagua.app-merged_res-5:\\mipmap-hdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\7.5.1\\com.innovatech.buenagua.app-main-7:\\mipmap-hdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "com.innovatech.buenagua.app-merged_res-5:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.innovatech.buenagua.app-main-7:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\7.5.1\\com.innovatech.buenagua.app-merged_res-5:\\mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\7.5.1\\com.innovatech.buenagua.app-main-7:\\mipmap-xxxhdpi\\ic_launcher.png"
+    }
+]

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>BUENAGUA - Gestión de Botellones</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Dynamic screen content rendered here -->
+    <div id="screen-root" class="screen-root"></div>
+
+    <!-- Bottom Navigation (hidden on Login) -->
+    <nav id="bottom-nav" class="bottom-nav hidden" aria-label="Navegación principal">
+      <button class="nav-item" data-tab="inicio" onclick="navigateTab('inicio')">
+        <span class="nav-indicator"></span>
+        <span class="nav-icon" id="nav-icon-inicio"></span>
+        <span class="nav-label">Inicio</span>
+      </button>
+      <button class="nav-item" data-tab="pedidos" onclick="navigateTab('pedidos')">
+        <span class="nav-indicator"></span>
+        <span class="nav-icon" id="nav-icon-pedidos"></span>
+        <span class="nav-label">Pedidos</span>
+      </button>
+      <button class="nav-item" data-tab="inventario" onclick="navigateTab('inventario')">
+        <span class="nav-indicator"></span>
+        <span class="nav-icon" id="nav-icon-inventario"></span>
+        <span class="nav-label">Inventario</span>
+      </button>
+      <button class="nav-item" data-tab="mas" onclick="toggleMoreMenu()">
+        <span class="nav-indicator"></span>
+        <span class="nav-icon" id="nav-icon-mas"></span>
+        <span class="nav-label">Más</span>
+      </button>
+    </nav>
+
+    <!-- Más Opciones Bottom Sheet Overlay -->
+    <div id="more-overlay" class="more-overlay hidden" onclick="closeMoreMenu()">
+      <div class="more-sheet" onclick="event.stopPropagation()">
+        <div class="more-handle"></div>
+        <div class="more-header">
+          <div>
+            <h2>Más Opciones</h2>
+            <p class="more-sub">Módulos administrativos y control</p>
+          </div>
+          <button class="more-close" onclick="closeMoreMenu()" aria-label="Cerrar menú">&times;</button>
+        </div>
+        <div class="more-list">
+          <button class="more-card" onclick="openFromMore('clientes')">
+            <div class="more-card-icon" id="more-icon-clientes"></div>
+            <div class="more-card-text">
+              <div class="more-card-title">Clientes y Distribuidores</div>
+              <div class="more-card-sub">Control de envases prestados y contacto</div>
+            </div>
+            <span class="more-chevron">&#8250;</span>
+          </button>
+
+          <button class="more-card" onclick="openFromMore('reposicion')">
+            <div class="more-card-icon" id="more-icon-reposicion"></div>
+            <div class="more-card-text">
+              <div class="more-card-title">Gestión de Reposición</div>
+              <div class="more-card-sub">Compra de lotes nuevos y reparto inicial</div>
+            </div>
+            <span class="more-chevron">&#8250;</span>
+          </button>
+
+          <button class="more-card" onclick="openFromMore('estadisticas')">
+            <div class="more-card-icon" id="more-icon-estadisticas"></div>
+            <div class="more-card-text">
+              <div class="more-card-title">Estadísticas y Reportes</div>
+              <div class="more-card-sub">Resumen mensual, rotación y pérdidas</div>
+            </div>
+            <span class="more-chevron">&#8250;</span>
+          </button>
+
+          <button class="more-card" onclick="openFromMore('configuracion')">
+            <div class="more-card-icon" id="more-icon-configuracion"></div>
+            <div class="more-card-text">
+              <div class="more-card-title">Configuración General</div>
+              <div class="more-card-sub">Usuarios, tarifas y alertas de stock</div>
+            </div>
+            <span class="more-chevron">&#8250;</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Reusable Modal / Bottom Sheet Container -->
+    <div id="modal-overlay" class="modal-overlay hidden" onclick="closeModal()">
+      <div id="modal-box" class="modal-box" onclick="event.stopPropagation()"></div>
+    </div>
+
+    <!-- In-app Toast -->
+    <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
